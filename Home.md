@@ -1,1 +1,14 @@
-Welcome to the noders wiki!
+The Node.js step-by-step tutorial for dummies.
+
+### Assumptions
+* You have basic knowledge of JavaScript
+* You understand how REST APIs work
+* You have some knowledge of MongoDB
+
+### Contents
+
+1. [Installation](/ultimagriever/noders/wiki/Installation)
+1. [Getting Started](/ultimagriever/noders/wiki/Getting-Started)
+1. [Introduction to Express](/ultimagriever/noders/wiki/Introduction-to-Express)
+1. [Introduction to Middlewares](/ultimagriever/noders/wiki/Introduction-to-Middlewares)
+1. [Database Connection](/ultimagriever/noders/wiki/Database-Connection)
