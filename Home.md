@@ -12,3 +12,4 @@ The Node.js step-by-step tutorial for dummies.
 1. [Introduction to Express](/ultimagriever/noders/wiki/Introduction-to-Express)
 1. [Introduction to Middlewares](/ultimagriever/noders/wiki/Introduction-to-Middlewares)
 1. [Database Connection](/ultimagriever/noders/wiki/Database-Connection)
+1. [Mongoose Models](/ultimagriever/noders/wiki/Mongoose-Models)
