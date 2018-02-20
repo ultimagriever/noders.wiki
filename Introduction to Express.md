@@ -82,6 +82,34 @@ curl http://localhost:8080
 
 You should see `Hello World!` printed on your screen.
 
+##### Arrow functions
+
+In JavaScript, anonymous functions have two possible syntaxes:
+`function() {}` and `() => {}`, the latter called a *fat arrow function*
+or just arrow function, in short. Arrow functions have the advantage
+of having shorter declaration, therefore saving on file size,
+and they can be used as shorthands when you have a function
+that returns a value immediately.
+
+This means that a function written like this:
+
+```javascript
+function (a, b) {
+  return a + b;
+}
+```
+
+can also be written like this:
+
+```javascript
+(a, b) => a + b
+```
+
+This is useful when passing anonymous functions as arguments
+to other functions, such as when we declare Express middlewares
+(described in the next section). All of the examples given in
+this tutorial will use arrow functions.
+
 ### Section Summary
 
 So far, we've seen:
@@ -90,5 +118,6 @@ So far, we've seen:
 * that `node_modules` should always be ignored by source control
 * how to listen to HTTP connections
 * how to create a route and listen on it
+* arrow function syntax
 
 **>> Next step:** [Introduction to Middlewares](/ultimagriever/noders/wiki/Introduction-to-Middlewares)
