@@ -14,3 +14,4 @@ The Node.js step-by-step tutorial for dummies.
 1. [Database Connection](/ultimagriever/noders/wiki/Database-Connection)
 1. [Mongoose Models](/ultimagriever/noders/wiki/Mongoose-Models)
 1. [Authentication](/ultimagriever/noders/wiki/Authentication)
+1. [Controllers and Routes](/ultimagriever/noders/wiki/Controllers-and-Routes)
