@@ -4,3 +4,4 @@
 1. [Introduction to Middlewares](/ultimagriever/noders/wiki/Introduction-to-Middlewares)
 1. [Database Connection](/ultimagriever/noders/wiki/Database-Connection)
 1. [Mongoose Models](/ultimagriever/noders/wiki/Mongoose-Models)
+1. [Authentication](/ultimagriever/noders/wiki/Authentication)
