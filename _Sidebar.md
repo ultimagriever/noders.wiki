@@ -7,3 +7,4 @@
 1. [Authentication](/ultimagriever/noders/wiki/Authentication)
 1. [Controllers and Routes](/ultimagriever/noders/wiki/Controllers-and-Routes)
 1. [Create a To-Do app](/ultimagriever/noders/wiki/Create-a-To-Do-app)
+1. [Automated Testing](/ultimagriever/noders/wiki/Automated-Testing)
