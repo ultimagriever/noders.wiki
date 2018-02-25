@@ -65,7 +65,10 @@ nano index.js
 
 ```javascript
 // ...
-app.listen(process.env.PORT || 8080, () => console.log('Express server listening on port 8080...'));
+const server = app.listen(process.env.PORT || 8080, () => {
+  const { address, port } = server.address(); 
+  console.log(`Express server listening on https://${address}:${port}`)
+});
 // ...
 ```
 
