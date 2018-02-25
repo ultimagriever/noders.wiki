@@ -170,7 +170,9 @@ routes(app);
 
 // Replace the error-handling middlewares with these
 app.use((err, req, res, next) => {
-  console.error(err, err.stack);
+  if (err.stack) {
+    console.error(err.stack);
+  }
   next(err);
 });
 

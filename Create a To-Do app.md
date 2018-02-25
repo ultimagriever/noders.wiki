@@ -121,12 +121,14 @@ module.exports = {
   async authenticate(req, res, next) {
     try {
       const todo = await Todo.findOne({ _id: req.params.id, owner: req.user._id });
-      
+
       if (!todo) {
         return next({ status: 403, message: "Forbidden" });
       }
-      
+
       next();
+    } catch (err) {
+      next(err);
     }
   }
 };

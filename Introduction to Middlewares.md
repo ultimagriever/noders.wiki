@@ -158,7 +158,9 @@ if you would like, as long as they are declared last.
 ```javascript
 // General logging error-handling middleware
 app.use((err, req, res, next) => {
-  console.error(err.stack);
+  if (err.stack) {
+    console.error(err.stack);
+  }
   next(err);
 });
 

@@ -17,3 +17,4 @@ The Node.js step-by-step tutorial for dummies.
 1. [Controllers and Routes](/ultimagriever/noders/wiki/Controllers-and-Routes)
 1. [Create a To-Do app](/ultimagriever/noders/wiki/Create-a-To-Do-app)
 1. [Automated Testing](/ultimagriever/noders/wiki/Automated-Testing)
+1. [Continuous Integration](/ultimagriever/noders/wiki/Continuous-Integration)
