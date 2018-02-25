@@ -136,7 +136,7 @@ In this case, you would get responses from this router by calling
 ### Error-handling middleware
 
 Error-handling middlewares are declared the exact same way as
-any other middleware, except they always has the following
+any other middleware, except they always have the following
 signature: `(err, req, res, next)`. Failing to provide a function
 with this signature, even if you don't actually use the `next`
 object, the middleware will not qualify as an error handler
