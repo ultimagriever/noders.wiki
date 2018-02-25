@@ -143,7 +143,7 @@ let's hop onto the next step.
 nano .env.testing
 ```
 
-```
+```dotenv
 MONGODB_URI=<your MongoDB testing database URI>
 JWT_SECRET_KEY=<keyboard cat>
 ```

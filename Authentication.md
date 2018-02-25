@@ -107,7 +107,7 @@ it's just a salt for the token generation. Add it to your
 nano .env
 ```
 
-```
+```dotenv
 # ...
 JWT_SECRET_KEY="keyboard cat"
 ```

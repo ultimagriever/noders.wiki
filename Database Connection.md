@@ -39,7 +39,7 @@ Add the connection string to your `.env` file. If there is no
 nano .env
 ```
 
-```
+```dotenv
 MONGODB_URI=mongodb://localhost:27017/noders
 ```
 
