@@ -71,4 +71,9 @@ that is updated every time Codeship runs a build/test of your
 code. You can find the link to that badge under the General tab
 on Project Settings.
 
+### Section Summary
+
+This section has covered:
+* How to set up Continuous Integration on Codeship
+
 **>> Next step:** [Deployment](/ultimagriever/noders/wiki/Deployment)
